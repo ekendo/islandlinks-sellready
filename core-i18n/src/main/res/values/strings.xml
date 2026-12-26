@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SellReady</string>
+    <string name="launch_description">Offline catalog and listing preparation</string>
+</resources>

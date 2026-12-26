@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_settings">Ajustes</string>
+    <string name="default_currency">Moneda predeterminada</string>
+    <string name="default_currency_hint">Se aplica al añadir un artículo. Los artículos existentes conservan su moneda.</string>
+    <string name="app_language">Idioma de la aplicación</string>
+    <string name="system_language">Idioma del sistema</string>
+    <string name="select_currency">Seleccionar moneda</string>
+    <string name="search_currency">Buscar por código o nombre</string>
+    <string name="no_currency_matches">No hay monedas que coincidan.</string>
+    <string name="change_currency_title">¿Cambiar la moneda del artículo?</string>
+    <string name="change_currency_clear">Cambiar a %1$s borra los importes introducidos. Introduce nuevos importes antes de guardar.</string>
+    <string name="change_currency_confirm">Borrar importes y cambiar</string>
+</resources>

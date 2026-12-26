@@ -1,0 +1,26 @@
+# Domain and proposed Room schema
+
+Store lowercase UUIDv4 text primary keys and UTC timestamps as epoch milliseconds. JSON uses UTC RFC 3339 timestamps. Foreign keys are indexed. Use Room transactions across related writes. Use checked arithmetic and restrict deletion of historical ledger and approval records. Archive a catalog item by default. Define deliberate purge with preview and transactional orphan handling in M1.
+
+| Table | Columns and constraints |
+| --- | --- |
+| CatalogItem | id UUID PK; sku display text plus normalized SKU unique within the local catalog; name text; askingCurrency and askingMinor nullable together; updatedAt millis; archived Boolean. A SKU collision on import is reviewed explicitly. |
+| MediaAsset | id UUID PK; itemId FK; sha256 text; mimeType; byteLength, width, height and position integers; unique itemId and position. Resolve bytes through an app-managed content-addressed path. Multiple records may share one blob. Delete a blob only when unreferenced. |
+| LocalizedContent | id UUID PK; itemId FK; locale BCP 47 tag; title and description text; unique itemId and locale. Store user authorship and preserve the original text. |
+| MarketplaceListing | id UUID PK; itemId FK; marketplace and site text; locale; immutable per-attempt snapshot reference; status; optional external seller and listing identifiers reserved for M3; nonnegative revision. Store draft content, asset IDs, money and quantity in an editable draft, then freeze them for approval. |
+| InventoryLedgerEntry | id UUID PK; itemId FK; occurredAt millis; kind; nonzero int delta; reason; optional correctsEntryId FK to same item; optional actualNet minor units and currency only on sale entries. Positive opening, return and restock. Sale reduces stock. Adjustments require a reason. |
+| ApprovalEvent | id UUID PK; listingId FK; occurredAt millis; action; frozen payload SHA-256; attemptId UUID; revision; local actor context. Append-only audit. Unique internal attempt identity binds an approval to one listing revision and payload. |
+
+Use ISO 4217 currency code and signed 64-bit minor units. Validate supported exponents against a pinned currency table, including zero- and three-decimal currencies. Encode JSON numbers within the safe integer range. No implied exchange rate. Estimated proceeds are a calculation snapshot with its inputs, schedule version or manual assumptions, and rounding rule. Compute price plus buyer-paid shipping, minus the seller's estimated fees, shipping cost and other expense. Include tax or rebates only when separately modeled. Round fees once per component from integer basis points using half-up rounding for nonnegative fees. Allow negative net. Actual net is a manually recorded or later reconciled settlement with known currency. Missing actual values remain null.
+
+Availability derives from the sum of ledger entries. Require nonnegative running stock by the chosen ordering (occurredAt, stable ID) and reject a write or merged import that would violate it, including across concurrent writes. Correct an inventory entry with an append-only reversal equal to its opposite and, where needed, a separate replacement entry in one transaction. Allow at most one direct reversal of an entry and disallow reversal cycles. Inventory corrections do not silently rewrite actual settlements. The M1 review must confirm how to record settlement adjustments independently of stock.
+
+## Net profit estimates
+
+Show estimated net proceeds and estimated net profit separately. Estimated net profit subtracts recorded cost of goods from estimated net proceeds. Display an unknown profit when acquisition cost is missing. Preserve the sale's actual settled proceeds as a distinct field. In M1, store optional per-unit acquisition cost in the item's currency, snapshot cost and assumptions for an estimate, and reject mixed-currency arithmetic. Seller-paid tax or other fees can be inputs only when explicitly labeled and are never double-counted.
+
+## First Room implementation
+
+Room version 1 implements catalog items and inventory ledger entries. The exported schema lives in `core-database/schemas`. Catalog fields include condition, notes, a single supported currency, optional acquisition and target amounts, and the explicit per-unit fee and shipping inputs. The initial pinned currency set is USD, EUR, GBP, CAD, HTG, BRL, JPY and KWD. No conversion is performed. The percentage fee is applied to the target plus buyer-paid shipping and rounded half-up in minor units. Blank fee and cost inputs other than acquisition cost default to zero. Missing acquisition cost yields unknown profit.
+
+The repository writes catalog edits and any quantity delta in one transaction, derives stock from the ledger and rejects edits to a stale item revision. A unique normalized-SKU index covers archived items as well as active items. Inventory adjustments append entries and never change prior events. Incremental event timestamps are ordered per item even if the clock moves backwards. Archiving retains the item and ledger. Posting a sale, settling actual proceeds, reversing historical events and restoring an archived item are outside this slice. Actual sale amounts have separate nullable ledger fields and are never filled from an estimate.

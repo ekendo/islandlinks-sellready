@@ -1,0 +1,42 @@
+<resources>
+  <string name="catalog_title">الكتالوج</string>
+  <string name="add_item">إضافة منتج</string>
+  <string name="edit_item">تعديل المنتج</string>
+  <string name="empty_catalog">لا توجد منتجات بعد. أضف منتجًا لبدء الكتالوج.</string>
+  <string name="catalog_load_error">تعذر تحميل الكتالوج المحلي.</string>
+  <string name="retry_catalog">إعادة المحاولة</string>
+  <string name="catalog_item_summary">رمز المنتج %1$s · الكمية %2$d</string>
+  <string name="target_summary">السعر المستهدف: %1$s</string>
+  <string name="item_sku">رمز المنتج (SKU)</string>
+  <string name="item_name">الاسم</string>
+  <string name="item_condition">الحالة</string>
+  <string name="item_notes">ملاحظات</string>
+  <string name="item_quantity">الكمية المتاحة</string>
+  <string name="pricing_heading">تسعير الوحدة</string>
+  <string name="currency_value">العملة: %1$s</string>
+  <string name="currency_hint">لا يؤدي تغيير العملة إلى تحويل المبالغ المدخلة.</string>
+  <string name="cost_per_unit">تكلفة الشراء</string>
+  <string name="target_price">السعر المستهدف</string>
+  <string name="fee_rate" formatted="false">نسبة الرسوم (من السعر والشحن المحصل من المشتري)</string>
+  <string name="fixed_fee">رسوم ثابتة</string>
+  <string name="buyer_shipping">الشحن المحصل من المشتري</string>
+  <string name="seller_shipping">تكلفة الشحن على البائع</string>
+  <string name="other_cost">تكاليف أخرى على البائع</string>
+  <string name="estimate_unknown">غير معروف</string>
+  <string name="estimated_proceeds">صافي العائد المتوقع: %1$s</string>
+  <string name="estimated_profit">صافي الربح المتوقع: %1$s</string>
+  <string name="actual_not_recorded">عائد البيع الفعلي: غير مسجل</string>
+  <string name="save_item">حفظ</string>
+  <string name="back_to_catalog">العودة إلى الكتالوج</string>
+  <string name="archive_item">أرشفة المنتج</string>
+  <string name="discard_title">تجاهل التغييرات غير المحفوظة؟</string>
+  <string name="discard_changes">تجاهل التغييرات</string>
+  <string name="keep_editing">متابعة التعديل</string>
+  <string name="archive_explanation">سيُزال المنتج من الكتالوج النشط مع حفظ سجل المخزون وتجاهل التعديلات غير المحفوظة.</string>
+  <string name="error_required">أدخل قيمة في الحقل المحدد.</string>
+  <string name="error_number">تحقق من الرقم المحدد أو عدد المنازل العشرية للعملة.</string>
+  <string name="error_duplicate">هذا الرمز مستخدم لمنتج آخر.</string>
+  <string name="error_stale">تغير المنتج. ارجع إلى الكتالوج وافتحه مجددًا.</string>
+  <string name="error_invalid">تحقق من طول النصوص والكمية.</string>
+  <string name="error_storage">تعذر حفظ التغييرات محليًا. حاول مجددًا.</string>
+</resources>

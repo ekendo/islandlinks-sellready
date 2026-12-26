@@ -1,0 +1,13 @@
+<resources>
+    <string name="barcode">Barcode</string>
+    <string name="scan_code">Scan barcode</string>
+    <string name="photos">Photos</string>
+    <string name="take_photo">Take photo</string>
+    <string name="import_photo">Import photo</string>
+    <string name="move_up">Move up</string>
+    <string name="remove_photo">Remove</string>
+    <string name="camera_failed">Camera unavailable</string>
+    <string name="photo_failed">Cannot open or save photo (25 MiB max)</string>
+    <string name="duplicate_photo">Photo already added</string>
+    <string name="scan_failed">No readable barcode. Retry or type it manually.</string>
+</resources>

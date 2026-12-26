@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_settings">Configurações</string>
+    <string name="default_currency">Moeda padrão</string>
+    <string name="default_currency_hint">Vale ao adicionar um item. Os itens existentes mantêm sua moeda.</string>
+    <string name="app_language">Idioma do aplicativo</string>
+    <string name="system_language">Idioma do sistema</string>
+    <string name="select_currency">Selecionar moeda</string>
+    <string name="search_currency">Buscar por código ou nome</string>
+    <string name="no_currency_matches">Nenhuma moeda encontrada.</string>
+    <string name="change_currency_title">Alterar a moeda do item?</string>
+    <string name="change_currency_clear">Mudar para %1$s apaga os valores informados. Informe novos valores antes de salvar.</string>
+    <string name="change_currency_confirm">Limpar valores e alterar</string>
+</resources>

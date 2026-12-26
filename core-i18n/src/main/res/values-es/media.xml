@@ -1,0 +1,13 @@
+<resources>
+    <string name="barcode">Código de barras</string>
+    <string name="scan_code">Escanear código</string>
+    <string name="photos">Fotos</string>
+    <string name="take_photo">Tomar foto</string>
+    <string name="import_photo">Importar foto</string>
+    <string name="move_up">Subir</string>
+    <string name="remove_photo">Quitar</string>
+    <string name="camera_failed">Cámara no disponible</string>
+    <string name="photo_failed">No se pudo abrir o guardar la foto (máx. 25 MiB)</string>
+    <string name="duplicate_photo">Foto ya añadida</string>
+    <string name="scan_failed">Código ilegible. Inténtalo de nuevo o escríbelo.</string>
+</resources>

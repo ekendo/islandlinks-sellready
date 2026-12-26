@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-01-01T12:00:00Z",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "sku": "SYN-MUG-01",
+      "name": "Sample ceramic mug",
+      "updatedAt": "2026-01-01T12:00:00Z",
+      "archived": false,
+      "askingPrice": {
+        "currency": "USD",
+        "minorUnits": 2500
+      },
+      "acquisitionCostPerUnit": {
+        "currency": "USD",
+        "minorUnits": 800
+      },
+      "currency": "USD",
+      "exponent": 2,
+      "rateBasisPoints": 1000,
+      "fixedFeeMinor": 30,
+      "shippingCostMinor": 500,
+      "otherCostMinor": 100,
+      "condition": "Good",
+      "barcode": "001234",
+      "specifications": "250 ml"
+    }
+  ],
+  "media": [],
+  "localizedContents": [
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "locale": "en",
+      "title": "Sample ceramic mug",
+      "description": "Synthetic example. Blue mug."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "locale": "es",
+      "title": "Taza de cerámica de muestra",
+      "description": "Ejemplo sintético. Taza azul."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "locale": "zh-Hans-CN",
+      "title": "杯子",
+      "description": "蓝色杯子",
+      "revision": 2
+    }
+  ],
+  "listingDrafts": [
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "locale": "zh-Hans-CN",
+      "title": "杯子",
+      "description": "蓝色杯子",
+      "revision": 2,
+      "marketplace": "classifieds",
+      "projectionOnly": true,
+      "mediaIds": []
+    }
+  ],
+  "inventoryLedger": [
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "occurredAt": "2026-01-01T12:00:00Z",
+      "kind": "opening",
+      "quantityDelta": 3,
+      "reason": "Synthetic opening count"
+    }
+  ]
+}

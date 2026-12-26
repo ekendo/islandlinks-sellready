@@ -1,0 +1,1 @@
+Initial offline catalog, pricing, inventory, sales, photos, barcode capture, seven-language listing drafts and portable backup/restore.

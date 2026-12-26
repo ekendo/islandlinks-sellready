@@ -1,0 +1,24 @@
+# Disabled review recipe for the 1.0.0 source candidate.
+Disabled: Pending reviewed public source revision and independent F-Droid build
+Categories:
+  - Inventory
+License: Apache-2.0
+AuthorName: Your Nerds, LLC
+AuthorEmail: kenyahhtah@gmail.com
+WebSite: https://your-nerds-portfolio.stirringgrant32.chatgpt.site
+SourceCode: https://github.com/ekendo/islandlinks-sellready
+IssueTracker: https://github.com/ekendo/islandlinks-sellready/issues
+RepoType: git
+Repo: https://github.com/ekendo/islandlinks-sellready.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 4
+    disable: Replace commit with reviewed release revision and validate toolchain
+    commit: REVIEWED_COMMIT_REQUIRED
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: None
+UpdateCheckMode: None

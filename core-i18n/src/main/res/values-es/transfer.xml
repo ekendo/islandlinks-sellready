@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">Copia e importación</string>
+  <string name="backup_hint">El ZIP contiene notas privadas, costos, historial, borradores y fotos sin metadatos. No está cifrado. Guárdalo en privado.</string>
+  <string name="original_warning">Incluir originales privados disponibles. Pueden contener datos GPS y de cámara.</string>
+  <string name="save_backup">Guardar copia ZIP</string>
+  <string name="partial_hint">JSON omite fotos. CSV solo incluye datos básicos y precios. No son copias completas.</string>
+  <string name="import_hint">Elige un ZIP, JSON o CSV de catálogo de confianza. Revisa antes de importar.</string>
+  <string name="inspect_file">Vista previa de importación</string>
+  <string name="preview_counts">Nuevos %1$d · Idénticos %2$d · Conflictos %3$d · Movimientos nuevos %4$d · Borradores %5$d · Fotos %6$d</string>
+  <string name="partial_csv">CSV parcial. No importa inventario, borradores ni fotos.</string>
+  <string name="conflicts">Conflictos de SKU o ID</string>
+  <string name="replace_fields">Reemplazar solo los campos coincidentes indicados. Conservar historial, borradores y fotos.</string>
+  <string name="keep_local">Conservar registros locales en conflictos pendientes.</string>
+  <string name="commit_import">Confirmar importación</string>
+  <string name="transfer_done">Completado</string>
+  <string name="import_failed">Importación detenida. Revisa formato, integridad, espacio y cambios locales. Si faltan fotos, usa el ZIP completo.</string>
+  <string name="export_failed">Error de exportación. Revisa espacio, fotos y límites de tamaño.</string>
+  <string name="public_hint">Publicación manual. Revisa texto y precio. El ZIP incluye Markdown y fotos sin metadatos. Sin originales ni carga automática.</string>
+  <string name="save_listing_zip">Guardar ZIP del anuncio</string>
+  <string name="share_listing_zip">Compartir ZIP del anuncio</string>
+  <string name="choose_template">Elegir plantilla CSV Create Drafts de Seller Hub</string>
+  <string name="template_failed">Revisa plantilla, columnas obligatorias, moneda, longitud del título y caracteres de fórmula.</string>
+</resources>

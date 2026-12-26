@@ -1,0 +1,24 @@
+<resources>
+  <string name="specifications">Especificações</string>
+  <string name="drafts">Rascunhos de anúncios</string>
+  <string name="draft_hint">Somente os rótulos são traduzidos. Seu texto permanece como foi escrito. Revise as observações antes de copiar. Nada é publicado automaticamente.</string>
+  <string name="listing_language">Idioma do anúncio</string>
+  <string name="common_draft">Rascunho comum</string>
+  <string name="classifieds">Classificados</string>
+  <string name="save_base">Salve este rascunho para criar versões por canal.</string>
+  <string name="unsaved_draft">Salve antes de trocar. Volte para descartar as alterações.</string>
+  <string name="preview_draft">Prévia</string>
+  <string name="draft_title">Título</string>
+  <string name="draft_description">Descrição</string>
+  <string name="draft_limits">Insira um título (1 a 200 caracteres) e uma descrição (1 a 10.000).</string>
+  <string name="regenerate">Gerar novamente</string>
+  <string name="replace_draft">Substituir os dois campos com dados do catálogo? Salve para manter a alteração.</string>
+  <string name="copy_title">Copiar título</string>
+  <string name="copy_description">Copiar descrição</string>
+  <string name="copied">Copiado</string>
+  <string name="share_listing">Compartilhar fotos do anúncio</string>
+  <string name="share_failed">Não foi possível compartilhar. Confira os arquivos e aplicativos disponíveis.</string>
+  <string name="draft_saved">Rascunho salvo</string>
+  <string name="privacy">Privacidade</string>
+  <string name="privacy_body">Os rascunhos ficam neste dispositivo. Copiar coloca o texto na área de transferência do sistema. Compartilhar envia apenas os JPEGs do anúncio sem dados EXIF ou GPS para o aplicativo escolhido. Os originais ficam privados. Verifique os detalhes visíveis e o texto antes de publicar. Outros aplicativos podem guardar cópias.</string>
+</resources>

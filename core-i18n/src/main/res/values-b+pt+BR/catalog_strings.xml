@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">Catálogo</string>
+    <string name="add_item">Adicionar item</string>
+    <string name="edit_item">Editar item</string>
+    <string name="empty_catalog">Ainda não há itens. Adicione um para começar.</string>
+    <string name="catalog_load_error">Não foi possível carregar o catálogo local.</string>
+    <string name="retry_catalog">Tentar novamente</string>
+    <string name="catalog_item_summary">SKU %1$s · Quantidade %2$d</string>
+    <string name="target_summary">Preço-alvo: %1$s</string>
+    <string name="item_sku">SKU</string>
+    <string name="item_name">Nome</string>
+    <string name="item_condition">Condição</string>
+    <string name="item_notes">Notas</string>
+    <string name="item_quantity">Quantidade em estoque</string>
+    <string name="pricing_heading">Preços por unidade</string>
+    <string name="currency_value">Moeda: %1$s</string>
+    <string name="currency_hint">Mudar a moeda não converte os valores informados.</string>
+    <string name="cost_per_unit">Custo de aquisição</string>
+    <string name="target_price">Preço-alvo</string>
+    <string name="fee_rate" formatted="false">Taxa (% do preço e do frete cobrado)</string>
+    <string name="fixed_fee">Taxa fixa</string>
+    <string name="buyer_shipping">Frete cobrado do comprador</string>
+    <string name="seller_shipping">Custo de frete do vendedor</string>
+    <string name="other_cost">Outros custos do vendedor</string>
+    <string name="estimate_unknown">Desconhecido</string>
+    <string name="estimated_proceeds">Receita líquida estimada: %1$s</string>
+    <string name="estimated_profit">Lucro líquido estimado: %1$s</string>
+    <string name="actual_not_recorded">Receita real da venda: não registrada</string>
+    <string name="save_item">Salvar</string>
+    <string name="back_to_catalog">Voltar ao catálogo</string>
+    <string name="archive_item">Arquivar item</string>
+    <string name="discard_title">Descartar alterações não salvas?</string>
+    <string name="discard_changes">Descartar alterações</string>
+    <string name="keep_editing">Continuar editando</string>
+    <string name="archive_explanation">O item sai do catálogo ativo. O histórico de estoque é mantido. As alterações não salvas são descartadas.</string>
+    <string name="error_required">Informe um valor no campo destacado.</string>
+    <string name="error_number">Confira o número destacado ou a precisão da moeda.</string>
+    <string name="error_duplicate">Esse SKU já pertence a outro item.</string>
+    <string name="error_stale">Esse item mudou. Volte ao catálogo e abra o item novamente.</string>
+    <string name="error_invalid">Confira o tamanho dos campos e a quantidade.</string>
+    <string name="error_storage">Não foi possível salvar as alterações locais. Tente novamente.</string>
+</resources>

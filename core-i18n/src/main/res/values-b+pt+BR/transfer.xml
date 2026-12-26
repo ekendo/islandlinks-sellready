@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">Backup e importação</string>
+  <string name="backup_hint">O ZIP inclui notas privadas, custos, histórico, rascunhos e fotos sem metadados. Sem criptografia. Guarde em local privado.</string>
+  <string name="original_warning">Incluir originais privados disponíveis. Podem conter dados de GPS e câmera.</string>
+  <string name="save_backup">Salvar backup ZIP</string>
+  <string name="partial_hint">JSON não inclui fotos. CSV inclui apenas campos básicos e preços. Nenhum é um backup completo.</string>
+  <string name="import_hint">Escolha um ZIP, JSON ou CSV de catálogo confiável. Confira antes de importar.</string>
+  <string name="inspect_file">Prévia da importação</string>
+  <string name="preview_counts">Novos %1$d · Idênticos %2$d · Conflitos %3$d · Novos movimentos %4$d · Rascunhos %5$d · Fotos %6$d</string>
+  <string name="partial_csv">CSV parcial. Não importa estoque, rascunhos ou fotos.</string>
+  <string name="conflicts">Conflitos de SKU ou ID</string>
+  <string name="replace_fields">Substituir apenas os campos correspondentes acima. Manter histórico, rascunhos e fotos.</string>
+  <string name="keep_local">Manter dados locais nos conflitos pendentes.</string>
+  <string name="commit_import">Confirmar importação</string>
+  <string name="transfer_done">Concluído</string>
+  <string name="import_failed">Importação interrompida. Confira formato, integridade, espaço e alterações locais. Para fotos ausentes use o ZIP completo.</string>
+  <string name="export_failed">Erro de exportação. Confira espaço, fotos e limites de tamanho.</string>
+  <string name="public_hint">Publicação manual. Confira texto e preço. O ZIP inclui Markdown e fotos sem metadados. Sem originais nem envio automático.</string>
+  <string name="save_listing_zip">Salvar ZIP do anúncio</string>
+  <string name="share_listing_zip">Compartilhar ZIP do anúncio</string>
+  <string name="choose_template">Escolher modelo CSV Create Drafts do Seller Hub</string>
+  <string name="template_failed">Confira modelo, colunas obrigatórias, moeda, tamanho do título e caracteres de fórmula.</string>
+</resources>

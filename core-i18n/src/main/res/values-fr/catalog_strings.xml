@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">Catalogue</string>
+    <string name="add_item">Ajouter un article</string>
+    <string name="edit_item">Modifier l’article</string>
+    <string name="empty_catalog">Aucun article. Ajoutez un article pour commencer.</string>
+    <string name="catalog_load_error">Impossible de charger le catalogue local.</string>
+    <string name="retry_catalog">Réessayer</string>
+    <string name="catalog_item_summary">SKU %1$s · Quantité %2$d</string>
+    <string name="target_summary">Prix cible : %1$s</string>
+    <string name="item_sku">SKU</string>
+    <string name="item_name">Nom</string>
+    <string name="item_condition">État</string>
+    <string name="item_notes">Notes</string>
+    <string name="item_quantity">Quantité en stock</string>
+    <string name="pricing_heading">Prix par unité</string>
+    <string name="currency_value">Devise : %1$s</string>
+    <string name="currency_hint">Changer la devise ne convertit pas les montants saisis.</string>
+    <string name="cost_per_unit">Coût d’achat</string>
+    <string name="target_price">Prix cible</string>
+    <string name="fee_rate" formatted="false">Commission (% du prix et du port facturé)</string>
+    <string name="fixed_fee">Commission fixe</string>
+    <string name="buyer_shipping">Port facturé à l’acheteur</string>
+    <string name="seller_shipping">Coût de livraison du vendeur</string>
+    <string name="other_cost">Autres frais du vendeur</string>
+    <string name="estimate_unknown">Inconnu</string>
+    <string name="estimated_proceeds">Recette nette estimée : %1$s</string>
+    <string name="estimated_profit">Bénéfice net estimé : %1$s</string>
+    <string name="actual_not_recorded">Recette réelle de la vente : non enregistrée</string>
+    <string name="save_item">Enregistrer</string>
+    <string name="back_to_catalog">Retour au catalogue</string>
+    <string name="archive_item">Archiver l’article</string>
+    <string name="discard_title">Abandonner les modifications non enregistrées ?</string>
+    <string name="discard_changes">Abandonner les modifications</string>
+    <string name="keep_editing">Continuer la modification</string>
+    <string name="archive_explanation">L’article quitte le catalogue actif. Son historique de stock est conservé. Les modifications non enregistrées sont abandonnées.</string>
+    <string name="error_required">Saisissez une valeur dans le champ surligné.</string>
+    <string name="error_number">Vérifiez le nombre surligné ou la précision de la devise.</string>
+    <string name="error_duplicate">Ce SKU appartient déjà à un autre article.</string>
+    <string name="error_stale">Cet article a changé. Rouvrez-le depuis le catalogue.</string>
+    <string name="error_invalid">Vérifiez la longueur des champs et la quantité.</string>
+    <string name="error_storage">Impossible d’enregistrer les modifications locales. Réessayez.</string>
+</resources>

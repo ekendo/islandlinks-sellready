@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_settings">Paramèt</string>
+    <string name="default_currency">Lajan pa defo</string>
+    <string name="default_currency_hint">Sa aplike lè ou ajoute yon atik. Atik ki deja la yo kenbe lajan yo.</string>
+    <string name="app_language">Lang aplikasyon an</string>
+    <string name="system_language">Lang sistèm nan</string>
+    <string name="select_currency">Chwazi lajan</string>
+    <string name="search_currency">Chèche ak kòd oswa non</string>
+    <string name="no_currency_matches">Pa gen lajan ki koresponn.</string>
+    <string name="change_currency_title">Chanje lajan atik la?</string>
+    <string name="change_currency_clear">Chanje pou %1$s ap efase montan ou te antre yo. Antre nouvo montan anvan ou anrejistre.</string>
+    <string name="change_currency_confirm">Efase montan yo epi chanje</string>
+</resources>

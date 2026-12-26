@@ -1,0 +1,5 @@
+<paths>
+    <cache-path name="capture" path="capture/" />
+    <cache-path name="listing" path="listing-share/" />
+    <cache-path name="manual" path="listing-export/" />
+</paths>

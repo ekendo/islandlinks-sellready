@@ -1,0 +1,24 @@
+<resources>
+  <string name="specifications">Specifications</string>
+  <string name="drafts">Listing drafts</string>
+  <string name="draft_hint">Only labels are localized. Your text stays as entered. Review seller notes before copying. Nothing posts automatically.</string>
+  <string name="listing_language">Listing language</string>
+  <string name="common_draft">Common draft</string>
+  <string name="classifieds">Classifieds</string>
+  <string name="save_base">Save this draft to create separate channel versions.</string>
+  <string name="unsaved_draft">Save changes before switching. Back lets you discard them.</string>
+  <string name="preview_draft">Preview</string>
+  <string name="draft_title">Title</string>
+  <string name="draft_description">Description</string>
+  <string name="draft_limits">Enter a title (1–200 characters) and description (1–10,000).</string>
+  <string name="regenerate">Regenerate</string>
+  <string name="replace_draft">Replace both fields with a new draft from the catalog? Save to keep the change.</string>
+  <string name="copy_title">Copy title</string>
+  <string name="copy_description">Copy description</string>
+  <string name="copied">Copied</string>
+  <string name="share_listing">Share listing photos</string>
+  <string name="share_failed">Cannot share photos. Check the files and available apps.</string>
+  <string name="draft_saved">Draft saved</string>
+  <string name="privacy">Privacy</string>
+  <string name="privacy_body">Drafts stay on this device. Copy puts the selected text on the system clipboard. Share sends only listing JPEGs without source EXIF or GPS data to the app you choose. Originals stay private. Check visible details and text before posting. Other apps may keep copies.</string>
+</resources>

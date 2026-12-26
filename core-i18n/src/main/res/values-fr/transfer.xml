@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">Sauvegarde et import</string>
+  <string name="backup_hint">Le ZIP contient les notes privées, coûts, mouvements, brouillons et photos nettoyées. Non chiffré. Gardez-le privé.</string>
+  <string name="original_warning">Inclure les originaux privés disponibles. Ils peuvent contenir des données GPS et de caméra.</string>
+  <string name="save_backup">Enregistrer la sauvegarde ZIP</string>
+  <string name="partial_hint">JSON exclut les photos. CSV contient seulement les champs de base et les prix. Sauvegardes partielles.</string>
+  <string name="import_hint">Choisissez un ZIP, JSON ou CSV de catalogue fiable. Vérifiez avant l’import.</string>
+  <string name="inspect_file">Aperçu de l’import</string>
+  <string name="preview_counts">Nouveaux %1$d · Identiques %2$d · Conflits %3$d · Mouvements ajoutés %4$d · Brouillons %5$d · Photos %6$d</string>
+  <string name="partial_csv">CSV partiel. Aucun stock, brouillon ou photo importé.</string>
+  <string name="conflicts">Conflits de SKU ou d’identifiants</string>
+  <string name="replace_fields">Remplacer uniquement les champs correspondants indiqués. Conserver mouvements, brouillons et photos.</string>
+  <string name="keep_local">Garder les fiches locales pour les conflits non résolus.</string>
+  <string name="commit_import">Confirmer l’import</string>
+  <string name="transfer_done">Terminé</string>
+  <string name="import_failed">Import interrompu. Vérifiez format, intégrité, espace et changements locaux. Si des photos manquent, choisissez le ZIP complet.</string>
+  <string name="export_failed">Échec de l’export. Vérifiez espace, photos et limites de taille.</string>
+  <string name="public_hint">Publication manuelle. Vérifiez texte et prix. ZIP avec Markdown et photos nettoyées, sans originaux ni envoi automatique.</string>
+  <string name="save_listing_zip">Enregistrer le ZIP de l’annonce</string>
+  <string name="share_listing_zip">Partager le ZIP de l’annonce</string>
+  <string name="choose_template">Choisir le modèle CSV Create Drafts de Seller Hub</string>
+  <string name="template_failed">Vérifiez modèle, colonnes requises, devise, longueur du titre et caractères de formule.</string>
+</resources>

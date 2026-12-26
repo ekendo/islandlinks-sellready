@@ -1,0 +1,10 @@
+SellReady
+Copyright 2026 Your Nerds, LLC
+
+SellReady source and original SellReady tag artwork are licensed under the
+Apache License, Version 2.0. This grant does not grant trademark rights.
+
+Third-party dependency attributions and retained notices appear in
+app/src/main/assets/THIRD_PARTY_NOTICES.txt. See docs/currency-data.md for
+Unicode CLDR 48 currency label provenance. The Unicode License v3 is included
+in app/src/main/assets/UNICODE-LICENSE.txt.

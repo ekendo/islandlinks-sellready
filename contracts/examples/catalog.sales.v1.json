@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-01-04T12:00:00Z",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "sku": "SYN-MUG-01",
+      "name": "Sample ceramic mug",
+      "updatedAt": "2026-01-04T12:00:00Z",
+      "archived": false,
+      "askingPrice": {
+        "currency": "USD",
+        "minorUnits": 2500
+      },
+      "acquisitionCostPerUnit": {
+        "currency": "USD",
+        "minorUnits": 800
+      }
+    }
+  ],
+  "media": [],
+  "localizedContents": [
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "locale": "en",
+      "title": "Sample ceramic mug",
+      "description": "Synthetic example. Blue mug."
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "locale": "es",
+      "title": "Taza de cer\u00e1mica de muestra",
+      "description": "Ejemplo sint\u00e9tico. Taza azul."
+    }
+  ],
+  "listingDrafts": [],
+  "inventoryLedger": [
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "occurredAt": "2026-01-01T12:00:00Z",
+      "kind": "opening",
+      "quantityDelta": 3,
+      "reason": "Synthetic opening count"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "occurredAt": "2026-01-02T12:00:00Z",
+      "kind": "sale",
+      "quantityDelta": -2,
+      "reason": "manual_sale",
+      "actualNet": {
+        "currency": "USD",
+        "minorUnits": 3900
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "occurredAt": "2026-01-04T12:00:00Z",
+      "kind": "return",
+      "quantityDelta": 1,
+      "reason": "received"
+    }
+  ],
+  "saleEvents": [
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "saleId": "00000000-0000-4000-8000-000000000006",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "movementId": "00000000-0000-4000-8000-000000000005",
+      "kind": "sale",
+      "recordedAt": "2026-01-02T12:00:00Z",
+      "marketplace": "Local",
+      "reference": "SYN-01",
+      "saleDate": "2026-01-02",
+      "currency": "USD",
+      "quantity": 2,
+      "returned": 0,
+      "grossMinor": 5000,
+      "feeMinor": 500,
+      "shippingMinor": 600,
+      "refundedMinor": 0,
+      "unitCostMinor": 800,
+      "reason": ""
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "saleId": "00000000-0000-4000-8000-000000000006",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "kind": "refund",
+      "recordedAt": "2026-01-03T12:00:00Z",
+      "marketplace": "Local",
+      "reference": "SYN-01",
+      "saleDate": "2026-01-02",
+      "currency": "USD",
+      "quantity": 2,
+      "returned": 0,
+      "grossMinor": 5000,
+      "feeMinor": 500,
+      "shippingMinor": 600,
+      "refundedMinor": 2500,
+      "unitCostMinor": 800,
+      "reason": "partial",
+      "previousId": "00000000-0000-4000-8000-000000000006"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "saleId": "00000000-0000-4000-8000-000000000006",
+      "itemId": "00000000-0000-4000-8000-000000000001",
+      "kind": "return",
+      "recordedAt": "2026-01-04T12:00:00Z",
+      "marketplace": "Local",
+      "reference": "SYN-01",
+      "saleDate": "2026-01-02",
+      "currency": "USD",
+      "quantity": 2,
+      "returned": 1,
+      "grossMinor": 5000,
+      "feeMinor": 500,
+      "shippingMinor": 600,
+      "refundedMinor": 2500,
+      "unitCostMinor": 800,
+      "reason": "received",
+      "previousId": "00000000-0000-4000-8000-000000000007",
+      "movementId": "00000000-0000-4000-8000-000000000008"
+    }
+  ]
+}

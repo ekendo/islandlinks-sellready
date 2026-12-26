@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="open_settings">设置</string>
+    <string name="default_currency">默认币种</string>
+    <string name="default_currency_hint">仅适用于新增商品。已有商品的币种保持不变。</string>
+    <string name="app_language">应用语言</string>
+    <string name="system_language">跟随系统</string>
+    <string name="select_currency">选择币种</string>
+    <string name="search_currency">按代码或名称搜索</string>
+    <string name="no_currency_matches">未找到匹配的币种。</string>
+    <string name="change_currency_title">更改商品币种？</string>
+    <string name="change_currency_clear">切换到 %1$s 会清空已输入的金额。请在保存前重新输入金额。</string>
+    <string name="change_currency_confirm">清空金额并更改</string>
+</resources>

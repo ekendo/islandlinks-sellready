@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">Backup and import</string>
+  <string name="backup_hint">Full catalog ZIP includes private notes, costs, stock history, drafts and sanitized photos. Unencrypted. Store privately.</string>
+  <string name="original_warning">Include private originals when available. They may contain GPS and camera metadata.</string>
+  <string name="save_backup">Save backup ZIP</string>
+  <string name="partial_hint">JSON omits photos. CSV includes only basic item fields and asking prices. Neither is a full backup.</string>
+  <string name="import_hint">Choose a trusted catalog ZIP, JSON or catalog CSV. Review before importing.</string>
+  <string name="inspect_file">Preview import</string>
+  <string name="preview_counts">New items %1$d · Identical %2$d · Conflicts %3$d · New movements %4$d · Drafts %5$d · Photos %6$d</string>
+  <string name="partial_csv">Partial CSV. No stock, drafts or photos are imported.</string>
+  <string name="conflicts">Conflicting SKUs or IDs</string>
+  <string name="replace_fields">Replace matching item fields listed above only. Keep ledger, drafts and photos.</string>
+  <string name="keep_local">Keep local records for all unresolved conflicts.</string>
+  <string name="commit_import">Confirm import</string>
+  <string name="transfer_done">Completed</string>
+  <string name="import_failed">Import stopped. Check format, integrity, space and local changes. For missing photos choose the full ZIP.</string>
+  <string name="export_failed">Cannot export. Check storage, photo availability and size limits.</string>
+  <string name="public_hint">For manual posting only. Review text and price. Listing ZIP contains Markdown and sanitized photos. No originals or automatic upload.</string>
+  <string name="save_listing_zip">Save listing ZIP</string>
+  <string name="share_listing_zip">Share listing ZIP</string>
+  <string name="choose_template">Select Seller Hub Create Drafts CSV template</string>
+  <string name="template_failed">Check the template, required columns, currency, title length and unsafe spreadsheet characters.</string>
+</resources>

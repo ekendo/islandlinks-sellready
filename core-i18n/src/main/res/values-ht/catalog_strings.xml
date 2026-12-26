@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">Katalòg</string>
+    <string name="add_item">Ajoute atik</string>
+    <string name="edit_item">Modifye atik</string>
+    <string name="empty_catalog">Poko gen atik. Ajoute youn pou kòmanse.</string>
+    <string name="catalog_load_error">Nou pa t ka chaje katalòg lokal la.</string>
+    <string name="retry_catalog">Eseye ankò</string>
+    <string name="catalog_item_summary">SKU %1$s · Kantite %2$d</string>
+    <string name="target_summary">Pri sib: %1$s</string>
+    <string name="item_sku">SKU</string>
+    <string name="item_name">Non</string>
+    <string name="item_condition">Kondisyon</string>
+    <string name="item_notes">Nòt</string>
+    <string name="item_quantity">Kantite nan stok</string>
+    <string name="pricing_heading">Pri pou chak inite</string>
+    <string name="currency_value">Lajan: %1$s</string>
+    <string name="currency_hint">Chanje lajan an pa konvèti montan ou antre yo.</string>
+    <string name="cost_per_unit">Pri acha</string>
+    <string name="target_price">Pri sib</string>
+    <string name="fee_rate" formatted="false">Pousantaj frè sou pri ak livrezon achtè a</string>
+    <string name="fixed_fee">Frè fiks</string>
+    <string name="buyer_shipping">Livrezon achtè a peye</string>
+    <string name="seller_shipping">Depans livrezon vandè a</string>
+    <string name="other_cost">Lòt depans vandè a</string>
+    <string name="estimate_unknown">Pa konnen</string>
+    <string name="estimated_proceeds">Revni nèt estime: %1$s</string>
+    <string name="estimated_profit">Pwofi nèt estime: %1$s</string>
+    <string name="actual_not_recorded">Revni reyèl lavant: poko anrejistre</string>
+    <string name="save_item">Anrejistre</string>
+    <string name="back_to_catalog">Retounen nan katalòg</string>
+    <string name="archive_item">Achive atik</string>
+    <string name="discard_title">Jete chanjman ki poko anrejistre yo?</string>
+    <string name="discard_changes">Jete chanjman</string>
+    <string name="keep_editing">Kontinye modifye</string>
+    <string name="archive_explanation">Atik la soti nan katalòg aktif la. Istwa stok li rete. Chanjman ki poko anrejistre yo ap pèdi.</string>
+    <string name="error_required">Antre yon valè nan chan ki make a.</string>
+    <string name="error_number">Tcheke chif ki make a oswa kantite desimal la.</string>
+    <string name="error_duplicate">SKU sa a deja pou yon lòt atik.</string>
+    <string name="error_stale">Atik la chanje. Retounen nan katalòg epi ouvri li ankò.</string>
+    <string name="error_invalid">Tcheke longè chan yo ak kantite a.</string>
+    <string name="error_storage">Nou pa t ka anrejistre chanjman lokal yo. Eseye ankò.</string>
+</resources>

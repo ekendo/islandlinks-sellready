@@ -1,0 +1,38 @@
+import org.gradle.api.artifacts.component.ModuleComponentIdentifier
+
+gradle.projectsEvaluated {
+    rootProject.tasks.register("reviewReleaseClasspaths") {
+        doLast {
+            def report = new File(System.getenv("SELLREADY_CLASSPATH_REPORT"))
+            report.withWriter("UTF-8") { writer ->
+                writer.println("project\tconfiguration\tcoordinate")
+                rootProject.allprojects.sort { it.path }.each { project ->
+                    if (project.configurations.findByName("_internal-unified-test-platform-android-test-plugin-host-retention") != null) {
+                        throw new GradleException("The retired AGP retention configuration has returned in ${project.path}; review its dependency locks.")
+                    }
+                    def configurations = project.configurations.findAll {
+                        it.canBeResolved && (it.name == "testRuntimeClasspath" ||
+                            it.name in ["debugUnitTestRuntimeClasspath", "releaseUnitTestRuntimeClasspath",
+                                        "debugRuntimeClasspath", "releaseRuntimeClasspath"] ||
+                            it.name.endsWith("ProcessorClasspath") ||
+                            it.name.startsWith("kotlinCompilerClasspath") ||
+                            it.name.startsWith("_internal-unified-test-platform"))
+                    }
+                    configurations.add(project.buildscript.configurations.getByName("classpath"))
+                    configurations.each { configuration ->
+                        def graph = configuration.incoming.resolutionResult
+                        graph.allDependencies.findAll { it instanceof org.gradle.api.artifacts.result.UnresolvedDependencyResult }.each {
+                            throw new GradleException("Unresolved ${project.path}:${configuration.name}: ${it.attempted}")
+                        }
+                        graph.allComponents.each { component ->
+                            def id = component.id
+                            if (id instanceof ModuleComponentIdentifier) {
+                                writer.println("${project.path}\t${configuration.name}\t${id.group}:${id.module}:${id.version}")
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

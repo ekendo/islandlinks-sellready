@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">النسخ الاحتياطي والاستيراد</string>
+  <string name="backup_hint">يحتوي ملف ZIP الكامل على الملاحظات الخاصة والتكاليف وسجل المخزون والمبيعات والمسودات والصور المنقحة. الملف غير مشفر. احفظه في مكان خاص.</string>
+  <string name="original_warning">تضمين الصور الأصلية الخاصة عند توفرها. قد تحتوي على بيانات الموقع والكاميرا.</string>
+  <string name="save_backup">حفظ نسخة احتياطية بصيغة ZIP</string>
+  <string name="partial_hint">لا يتضمن JSON الصور. يقتصر CSV على حقول المنتج الأساسية والأسعار المطلوبة. كلاهما نسخة جزئية.</string>
+  <string name="import_hint">اختر ملف كتالوج موثوقًا بصيغة ZIP أو JSON أو CSV. راجعه قبل الاستيراد.</string>
+  <string name="inspect_file">معاينة الاستيراد</string>
+  <string name="preview_counts">منتجات جديدة %1$d · متطابقة %2$d · تعارضات %3$d · حركات جديدة %4$d · مسودات %5$d · صور %6$d</string>
+  <string name="partial_csv">ملف CSV جزئي. لا يُستورد المخزون أو المسودات أو الصور.</string>
+  <string name="conflicts">رموز أو معرفات متعارضة</string>
+  <string name="replace_fields">استبدال حقول المنتجات المطابقة المدرجة أعلاه فقط. الاحتفاظ بالسجل والمسودات والصور.</string>
+  <string name="keep_local">الاحتفاظ بالسجلات المحلية لجميع التعارضات المتبقية.</string>
+  <string name="commit_import">تأكيد الاستيراد</string>
+  <string name="transfer_done">اكتمل</string>
+  <string name="import_failed">توقف الاستيراد. تحقق من التنسيق وسلامة البيانات والمساحة والتغييرات المحلية. للصور المفقودة اختر ملف ZIP الكامل.</string>
+  <string name="export_failed">تعذر التصدير. تحقق من التخزين وتوفر الصور وحدود الحجم.</string>
+  <string name="public_hint">للنشر اليدوي فقط. راجع النص والسعر. يتضمن ملف الإعلان نص Markdown وصورًا منقحة دون الصور الأصلية أو الرفع التلقائي.</string>
+  <string name="save_listing_zip">حفظ ملف الإعلان بصيغة ZIP</string>
+  <string name="share_listing_zip">مشاركة ملف الإعلان بصيغة ZIP</string>
+  <string name="choose_template">اختيار قالب CSV لإنشاء مسودات Seller Hub</string>
+  <string name="template_failed">تحقق من القالب والأعمدة المطلوبة والعملة وطول العنوان والرموز غير الآمنة لجداول البيانات.</string>
+</resources>

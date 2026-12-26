@@ -1,0 +1,24 @@
+<resources>
+  <string name="specifications">المواصفات</string>
+  <string name="drafts">مسودات الإعلان</string>
+  <string name="draft_hint">تُترجم التسميات فقط. يبقى نصك كما أدخلته. راجع ملاحظات البائع قبل النسخ. لا يتم النشر تلقائيًا.</string>
+  <string name="listing_language">لغة الإعلان</string>
+  <string name="common_draft">مسودة مشتركة</string>
+  <string name="classifieds">إعلانات مبوبة</string>
+  <string name="save_base">احفظ المسودة لإنشاء نسخ منفصلة لكل قناة.</string>
+  <string name="unsaved_draft">احفظ التغييرات قبل التبديل أو ارجع لتجاهلها.</string>
+  <string name="preview_draft">معاينة</string>
+  <string name="draft_title">العنوان</string>
+  <string name="draft_description">الوصف</string>
+  <string name="draft_limits">أدخل عنوانًا من ١ إلى ٢٠٠ حرف ووصفًا من ١ إلى ١٠٠٠٠ حرف.</string>
+  <string name="regenerate">إعادة الإنشاء</string>
+  <string name="replace_draft">استبدال الحقلين بمسودة جديدة من الكتالوج؟ احفظ لتثبيت التغيير.</string>
+  <string name="copy_title">نسخ العنوان</string>
+  <string name="copy_description">نسخ الوصف</string>
+  <string name="copied">تم النسخ</string>
+  <string name="share_listing">مشاركة صور الإعلان</string>
+  <string name="share_failed">تعذرت مشاركة الصور. تحقق من الملفات والتطبيقات المتاحة.</string>
+  <string name="draft_saved">حُفظت المسودة</string>
+  <string name="privacy">الخصوصية</string>
+  <string name="privacy_body">تبقى المسودات على هذا الجهاز. يضع النسخ النص المحدد في حافظة النظام. ترسل المشاركة صور الإعلان بصيغة JPEG فقط دون بيانات EXIF أو GPS الأصلية إلى التطبيق الذي تختاره. تبقى الصور الأصلية خاصة. راجع النص والتفاصيل الظاهرة قبل النشر. قد تحتفظ التطبيقات الأخرى بنسخ.</string>
+</resources>

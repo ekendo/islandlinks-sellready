@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="catalog_title">商品目录</string>
+    <string name="add_item">添加商品</string>
+    <string name="edit_item">编辑商品</string>
+    <string name="empty_catalog">暂无商品。添加商品即可开始建立目录。</string>
+    <string name="catalog_load_error">无法加载本地商品目录。</string>
+    <string name="retry_catalog">重试</string>
+    <string name="catalog_item_summary">SKU %1$s · 数量 %2$d</string>
+    <string name="target_summary">目标售价：%1$s</string>
+    <string name="item_sku">SKU</string>
+    <string name="item_name">商品名称</string>
+    <string name="item_condition">商品状况</string>
+    <string name="item_notes">备注</string>
+    <string name="item_quantity">库存数量</string>
+    <string name="pricing_heading">单件定价</string>
+    <string name="currency_value">币种：%1$s</string>
+    <string name="currency_hint">更改币种不会自动换算已输入的金额。</string>
+    <string name="cost_per_unit">采购成本</string>
+    <string name="target_price">目标售价</string>
+    <string name="fee_rate" formatted="false">费率（按售价与买家支付运费之和的百分比计算）</string>
+    <string name="fixed_fee">固定费用</string>
+    <string name="buyer_shipping">向买家收取的运费</string>
+    <string name="seller_shipping">卖家承担的运费</string>
+    <string name="other_cost">卖家其他成本</string>
+    <string name="estimate_unknown">未知</string>
+    <string name="estimated_proceeds">预计净收入：%1$s</string>
+    <string name="estimated_profit">预计净利润：%1$s</string>
+    <string name="actual_not_recorded">实际销售收入：未记录</string>
+    <string name="save_item">保存</string>
+    <string name="back_to_catalog">返回商品目录</string>
+    <string name="archive_item">归档商品</string>
+    <string name="discard_title">放弃未保存的更改？</string>
+    <string name="discard_changes">放弃更改</string>
+    <string name="keep_editing">继续编辑</string>
+    <string name="archive_explanation">该商品将从当前目录中移除，库存记录会保留。未保存的更改将丢失。</string>
+    <string name="error_required">请填写标出的字段。</string>
+    <string name="error_number">请检查标出的数字或货币小数位数。</string>
+    <string name="error_duplicate">该 SKU 已被其他商品使用。</string>
+    <string name="error_stale">商品信息已更改。请返回目录重新打开。</string>
+    <string name="error_invalid">请检查商品字段长度和数量。</string>
+    <string name="error_storage">无法保存本地更改，请重试。</string>
+</resources>

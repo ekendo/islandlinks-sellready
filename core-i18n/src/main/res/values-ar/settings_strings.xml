@@ -1,0 +1,13 @@
+<resources>
+  <string name="open_settings">الإعدادات</string>
+  <string name="default_currency">العملة الافتراضية</string>
+  <string name="default_currency_hint">تُطبق عند إضافة منتج. تحتفظ المنتجات الحالية بعملتها.</string>
+  <string name="app_language">لغة التطبيق</string>
+  <string name="system_language">لغة النظام</string>
+  <string name="select_currency">اختيار العملة</string>
+  <string name="search_currency">البحث بالرمز أو الاسم</string>
+  <string name="no_currency_matches">لا توجد عملات مطابقة.</string>
+  <string name="change_currency_title">تغيير عملة المنتج؟</string>
+  <string name="change_currency_clear">سيؤدي التغيير إلى %1$s إلى مسح المبالغ المدخلة. أدخل مبالغ جديدة قبل الحفظ.</string>
+  <string name="change_currency_confirm">مسح المبالغ والتغيير</string>
+</resources>

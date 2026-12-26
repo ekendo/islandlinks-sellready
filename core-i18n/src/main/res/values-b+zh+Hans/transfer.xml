@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">备份与导入</string>
+  <string name="backup_hint">完整目录 ZIP 包含私人备注、成本、库存记录、草稿和已移除元数据的照片。文件未加密，请妥善保管。</string>
+  <string name="original_warning">包含可用的私人原图。原图可能含有 GPS 和相机信息。</string>
+  <string name="save_backup">保存 ZIP 备份</string>
+  <string name="partial_hint">JSON 不包含照片。CSV 仅包含基本商品信息和售价。两者都不是完整备份。</string>
+  <string name="import_hint">请选择可信的目录 ZIP、JSON 或 CSV 文件，导入前请核对。</string>
+  <string name="inspect_file">预览导入</string>
+  <string name="preview_counts">新增商品 %1$d · 相同 %2$d · 冲突 %3$d · 新增库存记录 %4$d · 草稿 %5$d · 照片 %6$d</string>
+  <string name="partial_csv">部分 CSV 数据。不会导入库存、草稿或照片。</string>
+  <string name="conflicts">SKU 或 ID 冲突</string>
+  <string name="replace_fields">仅替换上方匹配的商品字段。保留库存记录、草稿和照片。</string>
+  <string name="keep_local">所有未解决的冲突均保留本地记录。</string>
+  <string name="commit_import">确认导入</string>
+  <string name="transfer_done">已完成</string>
+  <string name="import_failed">导入已停止。请检查格式、完整性、空间和本地更改。缺少照片时请选择完整 ZIP。</string>
+  <string name="export_failed">导出失败。请检查存储空间、照片和文件大小限制。</string>
+  <string name="public_hint">仅供手动发布，请核对文字和价格。分享包内只有 Markdown 和已移除元数据的照片。不含原图，不会自动上传。</string>
+  <string name="save_listing_zip">保存商品 ZIP</string>
+  <string name="share_listing_zip">分享商品 ZIP</string>
+  <string name="choose_template">选择 Seller Hub 的 Create Drafts CSV 模板</string>
+  <string name="template_failed">请检查模板、必填列、币种、标题长度及可能触发公式的字符。</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+  <string name="transfer">Sovgad ak enpòtasyon</string>
+  <string name="backup_hint">ZIP la gen nòt prive, depans, mouvman stock, bouyon ak foto san metadone. Li pa chifre. Kenbe l prive.</string>
+  <string name="original_warning">Mete orijinal prive ki disponib yo. Yo ka gen done GPS ak kamera.</string>
+  <string name="save_backup">Sove sovgad ZIP</string>
+  <string name="partial_hint">JSON pa gen foto. CSV gen sèlman detay debaz ak pri. Yo pa sovgad konplè.</string>
+  <string name="import_hint">Chwazi yon ZIP, JSON oswa CSV katalòg ou fè konfyans. Verifye anvan enpòtasyon.</string>
+  <string name="inspect_file">Apèsi enpòtasyon</string>
+  <string name="preview_counts">Nouvo %1$d · Menm %2$d · Konfli %3$d · Nouvo mouvman %4$d · Bouyon %5$d · Foto %6$d</string>
+  <string name="partial_csv">CSV pasyèl. Li pa enpòte stock, bouyon ni foto.</string>
+  <string name="conflicts">Konfli SKU oswa ID</string>
+  <string name="replace_fields">Ranplase sèlman chan atik ki koresponn anlè yo. Kenbe mouvman, bouyon ak foto.</string>
+  <string name="keep_local">Kenbe done lokal pou konfli ki poko rezoud.</string>
+  <string name="commit_import">Konfime enpòtasyon</string>
+  <string name="transfer_done">Fini</string>
+  <string name="import_failed">Enpòtasyon kanpe. Verifye fòma, entegrite, espas ak chanjman lokal. Si foto manke, chwazi ZIP konplè a.</string>
+  <string name="export_failed">Ekspòtasyon echwe. Verifye espas, foto ak limit gwosè.</string>
+  <string name="public_hint">Pou piblikasyon manyèl. Verifye tèks ak pri. ZIP la gen Markdown ak foto san metadone. Pa gen orijinal ni telechajman otomatik.</string>
+  <string name="save_listing_zip">Sove ZIP anons la</string>
+  <string name="share_listing_zip">Pataje ZIP anons la</string>
+  <string name="choose_template">Chwazi modèl CSV Create Drafts Seller Hub</string>
+  <string name="template_failed">Verifye modèl, kolòn obligatwa, lajan, longè tit ak karaktè fòmil.</string>
+</resources>

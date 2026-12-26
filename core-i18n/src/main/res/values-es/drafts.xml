@@ -1,0 +1,24 @@
+<resources>
+  <string name="specifications">Especificaciones</string>
+  <string name="drafts">Borradores de anuncios</string>
+  <string name="draft_hint">Solo se traducen las etiquetas. Tu texto se conserva tal como lo escribiste. Revisa las notas antes de copiar. No se publica nada automáticamente.</string>
+  <string name="listing_language">Idioma del anuncio</string>
+  <string name="common_draft">Borrador común</string>
+  <string name="classifieds">Clasificados</string>
+  <string name="save_base">Guarda este borrador para crear versiones por canal.</string>
+  <string name="unsaved_draft">Guarda antes de cambiar. Vuelve atrás para descartar los cambios.</string>
+  <string name="preview_draft">Vista previa</string>
+  <string name="draft_title">Título</string>
+  <string name="draft_description">Descripción</string>
+  <string name="draft_limits">Introduce un título (1–200 caracteres) y una descripción (1–10 000).</string>
+  <string name="regenerate">Regenerar</string>
+  <string name="replace_draft">¿Reemplazar ambos campos con datos del catálogo? Guarda para conservar los cambios.</string>
+  <string name="copy_title">Copiar título</string>
+  <string name="copy_description">Copiar descripción</string>
+  <string name="copied">Copiado</string>
+  <string name="share_listing">Compartir fotos del anuncio</string>
+  <string name="share_failed">No se pueden compartir las fotos. Revisa los archivos y las aplicaciones disponibles.</string>
+  <string name="draft_saved">Borrador guardado</string>
+  <string name="privacy">Privacidad</string>
+  <string name="privacy_body">Los borradores permanecen en este dispositivo. Copiar coloca el texto en el portapapeles del sistema. Compartir envía a la aplicación elegida solo archivos JPEG del anuncio sin datos EXIF ni GPS del original. Los originales son privados. Revisa los detalles visibles y el texto antes de publicar. Otras aplicaciones pueden guardar copias.</string>
+</resources>

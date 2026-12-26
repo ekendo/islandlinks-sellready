@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">Catalog</string>
+    <string name="add_item">Add item</string>
+    <string name="edit_item">Edit item</string>
+    <string name="empty_catalog">No items yet. Add an item to start your catalog.</string>
+    <string name="catalog_load_error">Could not load the local catalog.</string>
+    <string name="retry_catalog">Retry</string>
+    <string name="catalog_item_summary">SKU %1$s · Quantity %2$d</string>
+    <string name="target_summary">Target price: %1$s</string>
+    <string name="item_sku">SKU</string>
+    <string name="item_name">Name</string>
+    <string name="item_condition">Condition</string>
+    <string name="item_notes">Notes</string>
+    <string name="item_quantity">Quantity on hand</string>
+    <string name="pricing_heading">Pricing per unit</string>
+    <string name="currency_value">Currency: %1$s</string>
+    <string name="currency_hint">Changing currency does not convert entered amounts.</string>
+    <string name="cost_per_unit">Acquisition cost</string>
+    <string name="target_price">Target price</string>
+    <string name="fee_rate" formatted="false">Fee rate (% of price and buyer shipping)</string>
+    <string name="fixed_fee">Fixed fee</string>
+    <string name="buyer_shipping">Shipping charged to buyer</string>
+    <string name="seller_shipping">Seller shipping cost</string>
+    <string name="other_cost">Other seller costs</string>
+    <string name="estimate_unknown">Unknown</string>
+    <string name="estimated_proceeds">Estimated net proceeds: %1$s</string>
+    <string name="estimated_profit">Estimated net profit: %1$s</string>
+    <string name="actual_not_recorded">Actual sale proceeds: not recorded</string>
+    <string name="save_item">Save</string>
+    <string name="back_to_catalog">Back to catalog</string>
+    <string name="archive_item">Archive item</string>
+    <string name="discard_title">Discard unsaved changes?</string>
+    <string name="discard_changes">Discard changes</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="archive_explanation">The item leaves the active catalog. Its stock history is kept. Unsaved edits are discarded.</string>
+    <string name="error_required">Enter a value for the highlighted field.</string>
+    <string name="error_number">Check the highlighted number or currency precision.</string>
+    <string name="error_duplicate">That SKU already belongs to another item.</string>
+    <string name="error_stale">This item changed. Return to the catalog and reopen it.</string>
+    <string name="error_invalid">Check item lengths and quantity.</string>
+    <string name="error_storage">Could not save the local changes. Try again.</string>
+</resources>

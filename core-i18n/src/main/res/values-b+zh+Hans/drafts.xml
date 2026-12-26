@@ -1,0 +1,24 @@
+<resources>
+  <string name="specifications">规格</string>
+  <string name="drafts">商品发布草稿</string>
+  <string name="draft_hint">仅标签会随语言变化，您填写的内容不会自动翻译。复制前请检查卖家备注。应用不会自动发布。</string>
+  <string name="listing_language">发布语言</string>
+  <string name="common_draft">通用草稿</string>
+  <string name="classifieds">分类广告</string>
+  <string name="save_base">请先保存通用草稿，再为不同渠道创建单独的版本。</string>
+  <string name="unsaved_draft">切换前请保存更改。返回可放弃更改。</string>
+  <string name="preview_draft">预览</string>
+  <string name="draft_title">标题</string>
+  <string name="draft_description">描述</string>
+  <string name="draft_limits">请输入标题（1–200 个字符）和描述（1–10,000 个字符）。</string>
+  <string name="regenerate">重新生成</string>
+  <string name="replace_draft">要用商品目录中的信息重新生成标题和描述吗？保存后更改才会生效。</string>
+  <string name="copy_title">复制标题</string>
+  <string name="copy_description">复制描述</string>
+  <string name="copied">已复制</string>
+  <string name="share_listing">分享商品照片</string>
+  <string name="share_failed">无法分享照片。请检查文件和可用的应用。</string>
+  <string name="draft_saved">草稿已保存</string>
+  <string name="privacy">隐私</string>
+  <string name="privacy_body">草稿保存在本设备上。复制会将所选文字放入系统剪贴板。分享只会将不含原始 EXIF 或 GPS 数据的商品 JPEG 图片发送至您选择的应用。原图不会分享。发布前请检查图片中的可见信息和文字。其他应用可能会保留副本。</string>
+</resources>

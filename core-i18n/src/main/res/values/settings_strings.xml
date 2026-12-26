@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_settings">Settings</string>
+    <string name="default_currency">Default currency</string>
+    <string name="default_currency_hint">Applies when you add an item. Existing items keep their currency.</string>
+    <string name="app_language">App language</string>
+    <string name="system_language">System default</string>
+    <string name="select_currency">Select currency</string>
+    <string name="search_currency">Search by code or name</string>
+    <string name="no_currency_matches">No currencies match.</string>
+    <string name="change_currency_title">Change item currency?</string>
+    <string name="change_currency_clear">Changing to %1$s clears the entered monetary amounts. Enter new amounts before saving.</string>
+    <string name="change_currency_confirm">Clear amounts and change</string>
+</resources>

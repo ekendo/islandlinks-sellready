@@ -1,0 +1,24 @@
+<resources>
+  <string name="specifications">Espesifikasyon</string>
+  <string name="drafts">Bouyon anons</string>
+  <string name="draft_hint">Se sèlman etikèt yo ki tradui. Tèks ou rete jan ou ekri l la. Verifye nòt yo anvan ou kopye. Anyen pa pibliye otomatikman.</string>
+  <string name="listing_language">Lang anons la</string>
+  <string name="common_draft">Bouyon komen</string>
+  <string name="classifieds">Ti anons</string>
+  <string name="save_base">Sove bouyon sa a pou kreye vèsyon apa pou chak kanal.</string>
+  <string name="unsaved_draft">Sove chanjman yo anvan ou chanje. Retounen pou abandone yo.</string>
+  <string name="preview_draft">Apèsi</string>
+  <string name="draft_title">Tit</string>
+  <string name="draft_description">Deskripsyon</string>
+  <string name="draft_limits">Antre yon tit (1–200 karaktè) ak yon deskripsyon (1–10 000).</string>
+  <string name="regenerate">Refè bouyon</string>
+  <string name="replace_draft">Ranplase toude chan yo ak enfòmasyon nan katalòg la? Sove pou kenbe chanjman yo.</string>
+  <string name="copy_title">Kopye tit</string>
+  <string name="copy_description">Kopye deskripsyon</string>
+  <string name="copied">Kopye</string>
+  <string name="share_listing">Pataje foto anons la</string>
+  <string name="share_failed">Pa ka pataje foto yo. Verifye fichye yo ak aplikasyon ki disponib yo.</string>
+  <string name="draft_saved">Bouyon an sove</string>
+  <string name="privacy">Konfidansyalite</string>
+  <string name="privacy_body">Bouyon yo rete sou aparèy sa a. Kopye mete tèks la nan près-papye sistèm nan. Pataje voye sèlman JPEG anons yo san done EXIF oswa GPS bay aplikasyon ou chwazi a. Foto orijinal yo rete prive. Verifye detay vizib yo ak tèks la anvan ou pibliye. Lòt aplikasyon ka kenbe kopi.</string>
+</resources>

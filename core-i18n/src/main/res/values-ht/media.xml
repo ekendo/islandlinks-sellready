@@ -1,0 +1,13 @@
+<resources>
+    <string name="barcode">Kòd ba</string>
+    <string name="scan_code">Eskane kòd ba</string>
+    <string name="photos">Foto</string>
+    <string name="take_photo">Pran foto</string>
+    <string name="import_photo">Enpòte foto</string>
+    <string name="move_up">Monte</string>
+    <string name="remove_photo">Retire</string>
+    <string name="camera_failed">Kamera pa disponib</string>
+    <string name="photo_failed">Pa ka ouvri oswa sove foto a (25 MiB maksimòm)</string>
+    <string name="duplicate_photo">Foto sa a deja la</string>
+    <string name="scan_failed">Kòd la pa lizib. Eseye ankò oswa tape li.</string>
+</resources>
